@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 2 | 2 |
-| last60d | 2026-10-02 | 0 | 0 | 1 | 2 | 2 | 12 |
-| 90d | 2026-09-02 | 1 | 0 | 1 | 5 | 2 | 15 |
-| last180d | 2026-06-04 | 1 | 0 | 1 | 8 | 3 | 21 |
-| 360d | 2025-12-06 | 2 | 0 | 3 | 16 | 4 | 40 |
-| last720d | 2024-12-11 | 3 | 0 | 3 | 45 | 8 | 157 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 2 | 2 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 2 | 2 | 12 |
+| 90d | 2026-09-03 | 1 | 0 | 1 | 5 | 2 | 15 |
+| last180d | 2026-06-05 | 1 | 0 | 1 | 8 | 3 | 21 |
+| 360d | 2025-12-07 | 2 | 0 | 3 | 16 | 4 | 40 |
+| last720d | 2024-12-12 | 3 | 0 | 3 | 45 | 8 | 157 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for visualvm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:38:36Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:36:11Z._

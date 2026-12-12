@@ -14,13 +14,13 @@ x install visualvm
 
 ## Code insight
 
-Total: **336,095** lines of code across **2791** files in the top 5 languages.
+Total: **336,104** lines of code across **2791** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 300,783 | 98,449 | 76,284 | 2421 |
 | Xml | 15,173 | 3,213 | 380 | 336 |
-| Json | 7,973 | 0 | 3 | 4 |
+| Json | 7,982 | 0 | 3 | 4 |
 | JavaScript | 3,691 | 643 | 252 | 9 |
 | TypeScript | 3,152 | 607 | 556 | 21 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.2.2` (2026-09-08)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-12-05
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 3,284 · **Forks**: 338 · **Open issues**: 642 · **Contributors**: 1,492
+- **Stars**: 3,284 · **Forks**: 339 · **Open issues**: 642 · **Contributors**: 1,491
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1 · **Open PRs**: 11 · **Closed issues**: 553 · **Open issues**: 89 · **Commits**: 104234
+- **Releases**: 28 · **Merged PRs**: 1 · **Open PRs**: 11 · **Closed issues**: 553 · **Open issues**: 89 · **Commits**: 104235
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 2 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 2 | 7 |
-| 90d | 2026-09-12 | 0 | 0 | 1 | 3 | 2 | 13 |
-| last180d | 2026-06-14 | 1 | 0 | 1 | 8 | 3 | 20 |
-| 360d | 2025-12-16 | 2 | 0 | 2 | 16 | 4 | 40 |
-| last720d | 2024-12-21 | 3 | 0 | 3 | 43 | 8 | 153 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 1 | 3 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 2 | 8 |
+| 90d | 2026-09-13 | 0 | 0 | 1 | 3 | 2 | 14 |
+| last180d | 2026-06-15 | 1 | 0 | 1 | 8 | 3 | 21 |
+| 360d | 2025-12-17 | 2 | 0 | 2 | 16 | 4 | 41 |
+| last720d | 2024-12-22 | 3 | 0 | 3 | 43 | 8 | 154 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for visualvm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:57:35Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:28:57Z._

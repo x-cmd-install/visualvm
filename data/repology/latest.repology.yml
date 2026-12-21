@@ -1,3 +1,25 @@
+- repo: kali_rolling
+  subrepo: main
+  srcname: visualvm
+  binnames:
+    - visualvm
+    - libvisualvm-jni
+  visiblename: visualvm
+  version: "2.2"
+  origversion: 2.2-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - misc
+- repo: homebrew_casks
+  srcname: visualvm
+  visiblename: VisualVM
+  version: 2.2.2
+  origversion: null
+  status: newest
+  summary: All-in-One Java Troubleshooting Tool
 - repo: arch
   subrepo: extra
   srcname: visualvm
@@ -9,6 +31,18 @@
   summary: Visual tool integrating several commandline JDK tools and lightweight profiling capabilities
   licenses:
     - custom:GPL
+- repo: aur
+  srcname: visualvm-git
+  binname: visualvm-git
+  visiblename: visualvm-git
+  version: 2.2.2.r104235.g369fbf41c
+  origversion: 2.2.2.r104235.g369fbf41c-1
+  status: rolling
+  summary: Visual tool integrating commandline JDK tools and lightweight profiling capabilities (master branch with JDK 27 support)
+  maintainers:
+    - xircom@aur
+  licenses:
+    - GPL-2.0-only WITH Classpath-exception-2.0
 - repo: chocolatey
   binname: VisualVM
   visiblename: visualvm (Install)
@@ -166,28 +200,6 @@
     - GPL-2-with-linking-exception
   categories:
     - dev-util
-- repo: homebrew_casks
-  srcname: visualvm
-  visiblename: VisualVM
-  version: 2.2.2
-  origversion: null
-  status: newest
-  summary: All-in-One Java Troubleshooting Tool
-- repo: kali_rolling
-  subrepo: main
-  srcname: visualvm
-  binnames:
-    - visualvm
-    - libvisualvm-jni
-  visiblename: visualvm
-  version: "2.2"
-  origversion: 2.2-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: dev-util/visualvm
   visiblename: dev-util/visualvm
@@ -323,6 +335,19 @@
   licenses:
     - GPL-2.0-or-later
     - Classpath-exception-2.0
+- repo: nix_stable_26_11
+  srcname: visualvm
+  visiblename: visualvm
+  version: 2.2.1
+  origversion: null
+  status: outdated
+  summary: Visual interface for viewing information about Java applications
+  maintainers:
+    - m@michalrus.com
+    - moaxcp@gmail.com
+  licenses:
+    - GPL-2.0-or-later
+    - Classpath-exception-2.0
 - repo: nix_unstable
   srcname: visualvm
   visiblename: visualvm
@@ -358,17 +383,6 @@
   summary: All-in-One Java Troubleshooting Tool
   maintainers:
     - matthias@mailaender.name
-- repo: parabola
-  subrepo: extra
-  srcname: visualvm
-  binname: visualvm
-  visiblename: visualvm
-  version: 2.2.1
-  origversion: 2.2.1-1
-  status: outdated
-  summary: Visual tool integrating several commandline JDK tools and lightweight profiling capabilities
-  licenses:
-    - custom:GPL
 - repo: pardus_21
   subrepo: main
   srcname: visualvm

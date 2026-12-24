@@ -14,11 +14,11 @@ x install visualvm
 
 ## Code insight
 
-Total: **336,104** lines of code across **2791** files in the top 5 languages.
+Total: **336,112** lines of code across **2791** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 300,783 | 98,449 | 76,284 | 2421 |
+| Java | 300,784 | 98,449 | 76,284 | 2421 |
 | Xml | 15,173 | 3,213 | 380 | 336 |
 | Json | 7,982 | 0 | 3 | 4 |
 | JavaScript | 3,691 | 643 | 252 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.2.2` (2026-09-08)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-22
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 3,285 · **Forks**: 340 · **Open issues**: 642 · **Contributors**: 1,497
+- **Stars**: 3,285 · **Forks**: 340 · **Open issues**: 642 · **Contributors**: 1,498
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1 · **Open PRs**: 11 · **Closed issues**: 553 · **Open issues**: 89 · **Commits**: 104235
+- **Releases**: 28 · **Merged PRs**: 1 · **Open PRs**: 11 · **Closed issues**: 553 · **Open issues**: 89 · **Commits**: 104238
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 2 | 3 |
-| 90d | 2026-09-24 | 0 | 0 | 1 | 2 | 2 | 13 |
-| last180d | 2026-06-26 | 1 | 0 | 1 | 7 | 3 | 18 |
-| 360d | 2025-12-28 | 2 | 0 | 2 | 16 | 4 | 40 |
-| last720d | 2025-01-02 | 3 | 0 | 3 | 43 | 8 | 154 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 2 | 6 |
+| 90d | 2026-09-25 | 0 | 0 | 1 | 2 | 2 | 16 |
+| last180d | 2026-06-27 | 1 | 0 | 1 | 7 | 3 | 21 |
+| 360d | 2025-12-29 | 2 | 0 | 2 | 16 | 4 | 43 |
+| last720d | 2025-01-03 | 3 | 0 | 3 | 42 | 8 | 157 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for visualvm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:27:42Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:51:44Z._

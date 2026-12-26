@@ -1,4 +1,66 @@
-- repo: kali_rolling
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: visualvm
+  binnames:
+    - libvisualvm-jni
+    - visualvm
+  visiblename: visualvm
+  version: 2.0.6
+  origversion: 2.0.6+dfsg-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@ubuntu.com
+    - ebourg@apache.org
+  categories:
+    - java
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: visualvm
+  binnames:
+    - libvisualvm-jni
+    - visualvm
+  visiblename: visualvm
+  version: 2.1.10
+  origversion: 2.1.10-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - java
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: visualvm
+  binnames:
+    - visualvm
+    - libvisualvm-jni
+  visiblename: visualvm
+  version: 2.1.5
+  origversion: 2.1.5-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@ubuntu.com
+    - ebourg@apache.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: visualvm
+  binnames:
+    - visualvm
+    - libvisualvm-jni
+  visiblename: visualvm
+  version: 2.1.10
+  origversion: 2.1.10-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - misc
+- repo: raspbian_testing
   subrepo: main
   srcname: visualvm
   binnames:
@@ -13,13 +75,6 @@
     - ebourg@apache.org
   categories:
     - misc
-- repo: homebrew_casks
-  srcname: visualvm
-  visiblename: VisualVM
-  version: 2.2.2
-  origversion: null
-  status: newest
-  summary: All-in-One Java Troubleshooting Tool
 - repo: arch
   subrepo: extra
   srcname: visualvm
@@ -200,6 +255,28 @@
     - GPL-2-with-linking-exception
   categories:
     - dev-util
+- repo: homebrew_casks
+  srcname: visualvm
+  visiblename: VisualVM
+  version: 2.2.2
+  origversion: null
+  status: newest
+  summary: All-in-One Java Troubleshooting Tool
+- repo: kali_rolling
+  subrepo: main
+  srcname: visualvm
+  binnames:
+    - visualvm
+    - libvisualvm-jni
+  visiblename: visualvm
+  version: "2.2"
+  origversion: 2.2-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-util/visualvm
   visiblename: dev-util/visualvm
@@ -465,83 +542,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: visualvm
-  binnames:
-    - libvisualvm-jni
-    - visualvm
-  visiblename: visualvm
-  version: 2.0.6
-  origversion: 2.0.6+dfsg-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@ubuntu.com
-    - ebourg@apache.org
-  categories:
-    - java
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: visualvm
-  binnames:
-    - libvisualvm-jni
-    - visualvm
-  visiblename: visualvm
-  version: 2.1.10
-  origversion: 2.1.10-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - java
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: visualvm
-  binnames:
-    - visualvm
-    - libvisualvm-jni
-  visiblename: visualvm
-  version: 2.1.5
-  origversion: 2.1.5-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@ubuntu.com
-    - ebourg@apache.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: visualvm
-  binnames:
-    - visualvm
-    - libvisualvm-jni
-  visiblename: visualvm
-  version: 2.1.10
-  origversion: 2.1.10-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: visualvm
-  binnames:
-    - visualvm
-    - libvisualvm-jni
-  visiblename: visualvm
-  version: "2.2"
-  origversion: 2.2-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-  categories:
-    - misc
 - repo: ubuntu_14_04
   subrepo: trusty/universe
   srcname: visualvm
@@ -573,22 +573,6 @@
   categories:
     - universe/devel
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/universe
-  srcname: visualvm
-  binnames:
-    - visualvm
-    - libvisualvm-jni
-  visiblename: visualvm
-  version: 1.4.2
-  origversion: 1.4.2-2~18.04.1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@ubuntu.com
-    - ebourg@apache.org
-  categories:
-    - universe/devel
-- repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: visualvm
   binnames:
@@ -598,6 +582,22 @@
   version: 1.3.9
   origversion: 1.3.9-1
   status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@ubuntu.com
+    - ebourg@apache.org
+  categories:
+    - universe/devel
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/universe
+  srcname: visualvm
+  binnames:
+    - visualvm
+    - libvisualvm-jni
+  visiblename: visualvm
+  version: 1.4.2
+  origversion: 1.4.2-2~18.04.1
+  status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - doko@ubuntu.com
@@ -727,11 +727,15 @@
     - ebourg@apache.org
   categories:
     - universe/devel
-- repo: wikidata
-  srcname: Q7936520
-  visiblename: VisualVM
-  version: 2.2.2
-  origversion: null
-  status: newest
+- repo: vaur
+  srcname: visualvm-git
+  binname: visualvm-git
+  visiblename: visualvm-git
+  version: 2.2.2.r104235.g369fbf41c
+  origversion: 2.2.2.r104235.g369fbf41c-1
+  status: rolling
+  summary: Visual tool integrating commandline JDK tools and lightweight profiling capabilities (master branch with JDK 27 support)
+  maintainers:
+    - xircom@aur
   licenses:
-    - GNU General Public License
+    - GPL-2.0-only WITH Classpath-exception-2.0

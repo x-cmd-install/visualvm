@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,286 · **Forks**: 340 · **Open issues**: 642 · **Contributors**: 1,497
+- **Stars**: 3,285 · **Forks**: 340 · **Open issues**: 642 · **Contributors**: 1,497
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 2 | 6 |
-| 90d | 2026-09-30 | 0 | 0 | 1 | 2 | 2 | 16 |
-| last180d | 2026-07-02 | 1 | 0 | 1 | 7 | 3 | 21 |
-| 360d | 2026-01-03 | 2 | 0 | 2 | 16 | 4 | 43 |
-| last720d | 2025-01-08 | 3 | 0 | 3 | 42 | 8 | 156 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 2 | 6 |
+| 90d | 2026-10-01 | 0 | 0 | 1 | 2 | 2 | 16 |
+| last180d | 2026-07-03 | 1 | 0 | 1 | 7 | 3 | 21 |
+| 360d | 2026-01-04 | 2 | 0 | 2 | 16 | 4 | 43 |
+| last720d | 2025-01-09 | 3 | 0 | 3 | 42 | 8 | 156 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for visualvm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:59Z._

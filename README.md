@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 2 | 7 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 2 | 2 | 17 |
-| last180d | 2026-07-05 | 1 | 0 | 1 | 7 | 3 | 22 |
-| 360d | 2026-01-06 | 2 | 0 | 2 | 15 | 4 | 44 |
-| last720d | 2025-01-11 | 3 | 0 | 3 | 42 | 8 | 157 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 5 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 1 | 7 |
+| 90d | 2026-10-04 | 0 | 0 | 1 | 2 | 2 | 17 |
+| last180d | 2026-07-06 | 1 | 0 | 1 | 7 | 3 | 22 |
+| 360d | 2026-01-07 | 2 | 0 | 2 | 15 | 4 | 44 |
+| last720d | 2025-01-12 | 3 | 0 | 3 | 42 | 8 | 157 |
 
 ## Release assets
 
@@ -74,20 +74,6 @@ Lowest-scoring checks:
 | [VisualVM_222.dmg](https://github.com/oracle/visualvm/releases/download/2.2.2/VisualVM_222.dmg) | 24.0 MiB | `other` |
 | [visualvm_222.zip](https://github.com/oracle/visualvm/releases/download/2.2.2/visualvm_222.zip) | 22.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **55** distros on [repology.org](https://repology.org/project/visualvm). **6** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.2.2` | ✅ latest |
-| Debian 14 | `2.2` | ⚠️ outdated |
-| Debian 13 | `2.1.10` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.1.8` | ⚠️ outdated |
-| Arch | `2.2.1` | ⚠️ outdated |
-| Nix unstable | `2.2.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for visualvm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `visualvm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +83,4 @@ Install metadata for visualvm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:32:02Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:05:46Z._
